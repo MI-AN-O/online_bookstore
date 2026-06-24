@@ -1,5 +1,5 @@
 <script setup>
-
+const user = JSON.parse(localStorage.getItem(User))
 </script>
 
 <template>

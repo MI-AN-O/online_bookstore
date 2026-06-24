@@ -7,6 +7,8 @@ import Library from '@/components/Library.vue'
 import Profile from '@/components/Profile.vue'
 import ViewBook from '@/components/ViewBook.vue'
 import Wishlist from '@/components/Wishlist.vue'
+import SignUp from '@/components/SignUp.vue'
+import Login from '@/components/Login.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -42,6 +44,14 @@ const router = createRouter({
 {
   path:'/wish_list',
   component: Wishlist
+},
+{
+  path: '/sign_up',
+  component: SignUp
+},
+{
+  path:'/Login',
+  component: Login
 }
   ],
 })

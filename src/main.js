@@ -20,11 +20,11 @@ const vuetify = createVuetify({
   },
 
 theme:{
-  defaultTheme: 'light',
+  // defaultTheme: 'light',
   themes: {
       light: {
         colors: {
-          primary: "#1876D3", 
+          primary: "#0A0A0A", 
           secondary: "#FDFBF7" 
         }
       },

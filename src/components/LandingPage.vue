@@ -7,15 +7,15 @@
         <v-row>
             <v-col>
                 <v-carousel cycle>
-                    <v-carousel-item src="/carousel1.jpg" cover>
+                    <v-carousel-item src="/Carousel1.jpeg" contain height="100%">
 
                     </v-carousel-item>
 
-                    <v-carousel-item src="/carousel2.jpg" cover>
+                    <v-carousel-item src="/Carousel2.jpeg" contain height="100%">
 
                     </v-carousel-item>
 
-                    <v-carousel-item src="/carousel3.jpg" cover>
+                    <v-carousel-item src="/Carousel3.jpeg" cover>
 
                     </v-carousel-item>
 
@@ -129,7 +129,7 @@
   </v-container>
 
  <!-- Footer -->
-  <v-container class="bg-primary" max-width="100%">
+  <v-container background="primary" max-width="100%" >
     <v-row>
         <v-col>
             <div align="center">
